@@ -1,0 +1,34 @@
+S.No.,Category,Indicator,Good,Average,Bad,Formula / Note
+1,Growth,Sales Growth,15% or more,5–15%,Less than 5%,
+2,Growth,Operating Profit,15% or more,5–15%,Less than 5%,
+3,Growth,Net Profit,15% or more,5–15%,Less than 5%,
+4,Growth,EPS,3-yr avg > 5-yr avg,,3-yr avg < 5-yr avg,Net Income / Shares Outstanding
+5,Valuation,Price-to-Earnings,10 or less,10–15,More than 15,current market price divided by earning per share
+6,Valuation,PEG Ratio,1 or less,,More than 1,price to earning  divided by average earning growth
+7,Valuation,Earning Yield,Greater than T-bills,,Less than T-bills,1 divided by price to earning ratio
+8,Valuation,Price-to-Book value,1.5 or less,,More than 1.5,share price divided by book value per share
+9,Valuation,Graham's Formula,22.5 or less,,More than 22.5,price to earning multiply by Price to book value < 22.5
+10,Valuation,Price-to-Sales Ratio,1.5 or less,1.5–3,More than 3,current market price divided by sales per share
+11,Valuation,Dividend Yield,Greater than 4%,,Less than 4%,dividend paid divided by current share price
+12,Valuation,EV over EBITDA,10 or less,,More than 10,enterprise value divided by ebitda
+13,Stability,Operating Margin,12% or more,5–12%,Less than 5%,Operating Profit divided by Total Revenue
+14,Stability,Net Margin,8% or more,3–8%,Less than 3%,Net Income divided by Total Revenue
+15,Stability,Tax Ratio,29% or more,,Less than 29%,Income Tax divided by Profit Before Tax
+16,Stability,Interest Coverage,5 or more,2.5–5,Less than 2.5,Operating Income divided by (Interest Expence)
+17,Stability,Debt-to-Equity Ratio,0.5 or less,0.5–1,More than 1,(ST Debt + ST Capital Leases) + (LT Debt + LT Capital Leases) divided by share holders equity
+18,Stability,Total Debt,3-yr avg < 5-yr avg,,3-yr avg > 5-yr avg,(ST Debt + ST Capital Leases) + (LT Debt + LT Capital Leases)
+19,Stability,Current Ratio,1.5 or more,0.8–1.5,Less than 0.8,Current Assets divided by current Liabilities
+20,Stability,Cash Flow from Operation,3-yr avg > 5-yr avg,,3-yr avg < 5-yr avg,
+21,Stability,Net Change in Cash,Positive,,Negative,Net Change in cash + cash flow from operations + cash flow from investing + cash flow from financing
+22,Stability,CCFO Vs CPAT,CCFO > CPAT,,CCFO < CPAT,
+23,Stability,Net Fixed Asset Turnover,3-yr avg > 5-yr avg,,3-yr avg < 5-yr avg,Total Revenue divided by average fixed asset
+24,Stability,Return-on-Equity,20% or more,,Less than 20%,Net Income divided by Total share holder equity
+25,Free Cash Flows,Free Cash Flows per Share,3-yr avg > 5-yr avg,,3-yr avg < 5-yr avg,
+26,Free Cash Flows,Free Cash Flows per Sale,10% or more,,Less than 10%,
+27,Free Cash Flows,Free Cash Flows per CFO,3-yr avg > 5-yr avg,,3-yr avg < 5-yr avg,
+28,Free Cash Flows,Cash Return on Invested Capital,13% or more,8–13%,Less than 8%,
+29,Inventory / Efficiency,Inventory Turnover Ratio,3-yr avg > 5-yr avg,,3-yr avg < 5-yr avg,Cost of Good Sold divided by Average Inventory
+30,Inventory / Efficiency,Days Receivable Outstanding,3-yr avg < 5-yr avg,,3-yr avg > 5-yr avg,Average Receivables divided by Total Revenue multiply by 365
+31,Inventory / Efficiency,Days Sales of Inventory,3-yr avg < 5-yr avg,,3-yr avg > 5-yr avg,Average Inventory divided by Cost of Goods Sold X 365
+32,Inventory / Efficiency,Days Payable Outstanding,3-yr avg > 5-yr avg,,3-yr avg < 5-yr avg,Average Accounts Payables divided by Cost of Goods Sold multiply by 365
+33,Inventory / Efficiency,Cash Conversion Cycle,3-yr avg < 5-yr avg,,3-yr avg > 5-yr avg,Cash Conversion Cycle = Days Recievables Outstanding + Days Sales of Inventory-Days Payable Outstanding
